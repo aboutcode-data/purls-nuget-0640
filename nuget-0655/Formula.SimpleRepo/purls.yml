@@ -25,6 +25,7 @@
 - pkg:nuget/Formula.SimpleRepo@1.8.7
 - pkg:nuget/Formula.SimpleRepo@1.9.0-beta
 - pkg:nuget/Formula.SimpleRepo@1.9.1-beta
+- pkg:nuget/Formula.SimpleRepo@2.10.0
 - pkg:nuget/Formula.SimpleRepo@2.6.0-beta
 - pkg:nuget/Formula.SimpleRepo@2.6.0-beta1
 - pkg:nuget/Formula.SimpleRepo@2.6.6-beta
