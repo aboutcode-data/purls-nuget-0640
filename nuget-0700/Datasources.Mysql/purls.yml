@@ -1,0 +1,4 @@
+- pkg:nuget/Datasources.Mysql@0.1.4
+- pkg:nuget/Datasources.Mysql@0.1.59
+- pkg:nuget/Datasources.Mysql@0.1.64
+- pkg:nuget/Datasources.Mysql@0.1.76
