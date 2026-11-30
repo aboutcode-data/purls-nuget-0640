@@ -1,4 +1,5 @@
 - pkg:nuget/NuvTools.Validation@10.0.0
+- pkg:nuget/NuvTools.Validation@11.0.1
 - pkg:nuget/NuvTools.Validation@7.0.0
 - pkg:nuget/NuvTools.Validation@8.0.0
 - pkg:nuget/NuvTools.Validation@8.0.1
