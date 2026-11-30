@@ -3,6 +3,8 @@
 - pkg:nuget/Soenneker.ZipCodes.Lookup@11.0.207
 - pkg:nuget/Soenneker.ZipCodes.Lookup@11.0.209
 - pkg:nuget/Soenneker.ZipCodes.Lookup@11.0.212
+- pkg:nuget/Soenneker.ZipCodes.Lookup@11.0.231
+- pkg:nuget/Soenneker.ZipCodes.Lookup@11.0.233
 - pkg:nuget/Soenneker.ZipCodes.Lookup@4.0.100
 - pkg:nuget/Soenneker.ZipCodes.Lookup@4.0.102
 - pkg:nuget/Soenneker.ZipCodes.Lookup@4.0.103
