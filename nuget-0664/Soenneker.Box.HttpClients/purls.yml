@@ -2,6 +2,7 @@
 - pkg:nuget/Soenneker.Box.HttpClients@11.0.169
 - pkg:nuget/Soenneker.Box.HttpClients@11.0.171
 - pkg:nuget/Soenneker.Box.HttpClients@11.0.179
+- pkg:nuget/Soenneker.Box.HttpClients@11.0.182
 - pkg:nuget/Soenneker.Box.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Box.HttpClients@4.0.115
 - pkg:nuget/Soenneker.Box.HttpClients@4.0.117
