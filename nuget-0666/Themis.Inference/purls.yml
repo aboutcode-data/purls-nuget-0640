@@ -1,3 +1,4 @@
 - pkg:nuget/Themis.Inference@1.0.0
 - pkg:nuget/Themis.Inference@1.3.0
 - pkg:nuget/Themis.Inference@2.0.3
+- pkg:nuget/Themis.Inference@4.8.0
