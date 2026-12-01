@@ -226,6 +226,7 @@
 - pkg:nuget/StrawberryShake.Maui@13.9.15
 - pkg:nuget/StrawberryShake.Maui@13.9.18
 - pkg:nuget/StrawberryShake.Maui@13.9.2
+- pkg:nuget/StrawberryShake.Maui@13.9.21
 - pkg:nuget/StrawberryShake.Maui@13.9.3
 - pkg:nuget/StrawberryShake.Maui@13.9.4
 - pkg:nuget/StrawberryShake.Maui@13.9.5
@@ -470,6 +471,7 @@
 - pkg:nuget/StrawberryShake.Maui@14.3.0
 - pkg:nuget/StrawberryShake.Maui@14.3.0-p.1
 - pkg:nuget/StrawberryShake.Maui@14.3.0-p.2
+- pkg:nuget/StrawberryShake.Maui@14.3.7
 - pkg:nuget/StrawberryShake.Maui@14.4.0-p.1
 - pkg:nuget/StrawberryShake.Maui@14.4.0-p.10
 - pkg:nuget/StrawberryShake.Maui@14.4.0-p.2
@@ -548,6 +550,7 @@
 - pkg:nuget/StrawberryShake.Maui@15.1.17
 - pkg:nuget/StrawberryShake.Maui@15.1.2
 - pkg:nuget/StrawberryShake.Maui@15.1.2-p.1
+- pkg:nuget/StrawberryShake.Maui@15.1.22
 - pkg:nuget/StrawberryShake.Maui@15.1.3
 - pkg:nuget/StrawberryShake.Maui@15.1.4
 - pkg:nuget/StrawberryShake.Maui@15.1.4-p.1
