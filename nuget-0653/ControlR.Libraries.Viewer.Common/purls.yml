@@ -1,2 +1,4 @@
 - pkg:nuget/ControlR.Libraries.Viewer.Common@0.24.14
 - pkg:nuget/ControlR.Libraries.Viewer.Common@0.27.7
+- pkg:nuget/ControlR.Libraries.Viewer.Common@0.28.15
+- pkg:nuget/ControlR.Libraries.Viewer.Common@0.30.10
