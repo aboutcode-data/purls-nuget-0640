@@ -1,3 +1,7 @@
 - pkg:nuget/redb.CLI@3.3.3
 - pkg:nuget/redb.CLI@3.7.0
 - pkg:nuget/redb.CLI@3.7.1
+- pkg:nuget/redb.CLI@4.6.1
+- pkg:nuget/redb.CLI@4.7.1
+- pkg:nuget/redb.CLI@4.7.4
+- pkg:nuget/redb.CLI@4.7.8
