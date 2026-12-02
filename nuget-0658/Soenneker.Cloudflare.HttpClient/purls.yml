@@ -6,6 +6,8 @@
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@11.0.554
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@11.0.558
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@11.0.564
+- pkg:nuget/Soenneker.Cloudflare.HttpClient@11.0.567
+- pkg:nuget/Soenneker.Cloudflare.HttpClient@11.0.572
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.HttpClient@3.0.11
