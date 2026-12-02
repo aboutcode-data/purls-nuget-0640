@@ -13,6 +13,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@17.0.0-beta.1075
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@17.0.0-beta.1078
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@17.0.0-beta.1090
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@17.0.1-beta.1093
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@9.4.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@9.4.1-beta.271
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Adminer@9.4.1-beta.272
