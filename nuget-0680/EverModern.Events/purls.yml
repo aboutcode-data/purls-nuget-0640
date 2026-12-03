@@ -1,2 +1,4 @@
 - pkg:nuget/EverModern.Events@0.0.12
 - pkg:nuget/EverModern.Events@0.0.16
+- pkg:nuget/EverModern.Events@0.0.38
+- pkg:nuget/EverModern.Events@0.0.40
