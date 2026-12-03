@@ -118,4 +118,7 @@
 - pkg:nuget/NStore.Tpl@1.3.0-codex-poller-at-0002
 - pkg:nuget/NStore.Tpl@1.5.0-alpha0022
 - pkg:nuget/NStore.Tpl@1.5.0-alpha0028
+- pkg:nuget/NStore.Tpl@1.5.0-alpha0035
+- pkg:nuget/NStore.Tpl@1.5.0-alpha0038
+- pkg:nuget/NStore.Tpl@1.5.0-alpha0056
 - pkg:nuget/NStore.Tpl@10.1.0-pre0012
