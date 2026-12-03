@@ -8,3 +8,4 @@
 - pkg:nuget/CQ.AuthProvider.SDK@1.3.4
 - pkg:nuget/CQ.AuthProvider.SDK@2.0.7
 - pkg:nuget/CQ.AuthProvider.SDK@3.0.0
+- pkg:nuget/CQ.AuthProvider.SDK@3.1.3
