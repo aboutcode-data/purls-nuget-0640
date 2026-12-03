@@ -39,3 +39,6 @@
 - pkg:nuget/SpawnDev.ILGPU@5.4.45
 - pkg:nuget/SpawnDev.ILGPU@5.4.46
 - pkg:nuget/SpawnDev.ILGPU@5.4.55
+- pkg:nuget/SpawnDev.ILGPU@5.4.60
+- pkg:nuget/SpawnDev.ILGPU@5.4.61
+- pkg:nuget/SpawnDev.ILGPU@5.4.63

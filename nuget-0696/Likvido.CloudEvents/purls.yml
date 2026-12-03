@@ -4,3 +4,5 @@
 - pkg:nuget/Likvido.CloudEvents@1.0.3
 - pkg:nuget/Likvido.CloudEvents@1.1.0
 - pkg:nuget/Likvido.CloudEvents@1.2.0
+- pkg:nuget/Likvido.CloudEvents@1.3.0
+- pkg:nuget/Likvido.CloudEvents@2.0.0
