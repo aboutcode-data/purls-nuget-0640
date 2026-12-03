@@ -24,3 +24,6 @@
 - pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261123-ci1800
 - pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261123-ci1804
 - pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261123-ci1832
+- pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261126-ci2039
+- pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261127-ci1956
+- pkg:nuget/Ama.Enterprise.P2p.Telemetry@0.2.261202-ci1955
