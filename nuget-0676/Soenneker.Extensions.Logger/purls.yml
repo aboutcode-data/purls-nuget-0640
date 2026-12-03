@@ -3,6 +3,7 @@
 - pkg:nuget/Soenneker.Extensions.Logger@11.0.304
 - pkg:nuget/Soenneker.Extensions.Logger@11.0.310
 - pkg:nuget/Soenneker.Extensions.Logger@11.0.315
+- pkg:nuget/Soenneker.Extensions.Logger@11.0.318
 - pkg:nuget/Soenneker.Extensions.Logger@3.0.1
 - pkg:nuget/Soenneker.Extensions.Logger@3.0.10
 - pkg:nuget/Soenneker.Extensions.Logger@3.0.11
