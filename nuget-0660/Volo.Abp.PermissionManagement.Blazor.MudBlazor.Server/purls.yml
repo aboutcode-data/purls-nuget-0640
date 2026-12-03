@@ -4,3 +4,5 @@
 - pkg:nuget/Volo.Abp.PermissionManagement.Blazor.MudBlazor.Server@10.7.0-rc.2
 - pkg:nuget/Volo.Abp.PermissionManagement.Blazor.MudBlazor.Server@10.7.0-rc.3
 - pkg:nuget/Volo.Abp.PermissionManagement.Blazor.MudBlazor.Server@10.7.0-rc.5
+- pkg:nuget/Volo.Abp.PermissionManagement.Blazor.MudBlazor.Server@11.0.0-rc.3
+- pkg:nuget/Volo.Abp.PermissionManagement.Blazor.MudBlazor.Server@11.0.1
