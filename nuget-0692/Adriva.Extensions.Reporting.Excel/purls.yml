@@ -1,3 +1,4 @@
+- pkg:nuget/Adriva.Extensions.Reporting.Excel@10.0.0
 - pkg:nuget/Adriva.Extensions.Reporting.Excel@3.2.0-poc
 - pkg:nuget/Adriva.Extensions.Reporting.Excel@3.2.0-poc2
 - pkg:nuget/Adriva.Extensions.Reporting.Excel@3.2.12
