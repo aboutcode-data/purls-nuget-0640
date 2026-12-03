@@ -1,3 +1,4 @@
+- pkg:nuget/Orleans.Lattice.Auth@10.0.0
 - pkg:nuget/Orleans.Lattice.Auth@7.9.1
 - pkg:nuget/Orleans.Lattice.Auth@9.5.0
 - pkg:nuget/Orleans.Lattice.Auth@9.9.0
