@@ -1,5 +1,6 @@
 - pkg:nuget/ExamineX.Shared.Umbraco@10.0.2
 - pkg:nuget/ExamineX.Shared.Umbraco@10.0.3
+- pkg:nuget/ExamineX.Shared.Umbraco@11.0.0-rc.2
 - pkg:nuget/ExamineX.Shared.Umbraco@4.2.0
 - pkg:nuget/ExamineX.Shared.Umbraco@4.2.0-beta.2
 - pkg:nuget/ExamineX.Shared.Umbraco@4.2.1
