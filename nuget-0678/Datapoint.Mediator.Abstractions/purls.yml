@@ -1,1 +1,2 @@
 - pkg:nuget/Datapoint.Mediator.Abstractions@3.0.0
+- pkg:nuget/Datapoint.Mediator.Abstractions@4.0.0-beta.7
