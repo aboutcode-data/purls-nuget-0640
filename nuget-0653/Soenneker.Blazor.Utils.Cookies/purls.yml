@@ -9,6 +9,10 @@
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.203
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.205
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.207
+- pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.212
+- pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.214
+- pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.219
+- pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.231
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.104
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.121
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.129
