@@ -216,3 +216,4 @@
 - pkg:nuget/Shiny.Nfc@3.0.0-alpha-0396
 - pkg:nuget/Shiny.Nfc@3.0.0-alpha-0399
 - pkg:nuget/Shiny.Nfc@3.0.0-alpha-0402
+- pkg:nuget/Shiny.Nfc@7.3.0-beta.4
