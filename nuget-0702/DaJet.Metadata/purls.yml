@@ -23,3 +23,6 @@
 - pkg:nuget/DaJet.Metadata@5.0.27
 - pkg:nuget/DaJet.Metadata@5.0.28
 - pkg:nuget/DaJet.Metadata@5.1.1
+- pkg:nuget/DaJet.Metadata@5.1.2
+- pkg:nuget/DaJet.Metadata@5.1.5
+- pkg:nuget/DaJet.Metadata@5.1.8
