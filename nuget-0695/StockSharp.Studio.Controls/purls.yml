@@ -172,6 +172,7 @@
 - pkg:nuget/StockSharp.Studio.Controls@5.0.252
 - pkg:nuget/StockSharp.Studio.Controls@5.0.253
 - pkg:nuget/StockSharp.Studio.Controls@5.0.254
+- pkg:nuget/StockSharp.Studio.Controls@5.0.256
 - pkg:nuget/StockSharp.Studio.Controls@5.0.26
 - pkg:nuget/StockSharp.Studio.Controls@5.0.27
 - pkg:nuget/StockSharp.Studio.Controls@5.0.28
