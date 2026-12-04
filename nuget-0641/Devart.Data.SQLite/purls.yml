@@ -66,3 +66,4 @@
 - pkg:nuget/Devart.Data.SQLite@6.4.290
 - pkg:nuget/Devart.Data.SQLite@7.0.0
 - pkg:nuget/Devart.Data.SQLite@7.3.248
+- pkg:nuget/Devart.Data.SQLite@7.3.268
