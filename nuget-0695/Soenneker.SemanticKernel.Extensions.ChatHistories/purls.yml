@@ -1,3 +1,6 @@
+- pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@11.0.70
+- pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@11.0.72
+- pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@11.0.73
 - pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Extensions.ChatHistories@3.0.11
