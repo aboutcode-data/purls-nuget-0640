@@ -8,6 +8,9 @@
 - pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.168
 - pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.172
+- pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.175
+- pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.183
+- pkg:nuget/Soenneker.Pinecone.HttpClients@11.0.184
 - pkg:nuget/Soenneker.Pinecone.HttpClients@4.0.103
 - pkg:nuget/Soenneker.Pinecone.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Pinecone.HttpClients@4.0.11
