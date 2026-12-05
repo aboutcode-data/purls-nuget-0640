@@ -69,6 +69,7 @@
 - pkg:nuget/ZUGFeRD-csharp@17.5.0
 - pkg:nuget/ZUGFeRD-csharp@18.0.0-beta1
 - pkg:nuget/ZUGFeRD-csharp@18.0.0-beta2
+- pkg:nuget/ZUGFeRD-csharp@18.0.1
 - pkg:nuget/ZUGFeRD-csharp@2.0.0
 - pkg:nuget/ZUGFeRD-csharp@2.1.0
 - pkg:nuget/ZUGFeRD-csharp@2.10.0
