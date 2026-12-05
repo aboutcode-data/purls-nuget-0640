@@ -10,3 +10,4 @@
 - pkg:nuget/CoreGame.SharedMeta.Debug@0.42.0
 - pkg:nuget/CoreGame.SharedMeta.Debug@0.47.0
 - pkg:nuget/CoreGame.SharedMeta.Debug@0.5.1
+- pkg:nuget/CoreGame.SharedMeta.Debug@0.50.1
