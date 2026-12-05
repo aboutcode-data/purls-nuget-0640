@@ -34,3 +34,4 @@
 - pkg:nuget/Leistd.MultiTenancy.ServiceClient@2.0.0-beta.524
 - pkg:nuget/Leistd.MultiTenancy.ServiceClient@2.0.0-beta.568
 - pkg:nuget/Leistd.MultiTenancy.ServiceClient@2.0.0-beta.582
+- pkg:nuget/Leistd.MultiTenancy.ServiceClient@2.1.0-beta.61
