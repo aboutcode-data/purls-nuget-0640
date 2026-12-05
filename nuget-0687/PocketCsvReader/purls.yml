@@ -12,6 +12,8 @@
 - pkg:nuget/PocketCsvReader@2.0.0-ci.14
 - pkg:nuget/PocketCsvReader@2.0.1
 - pkg:nuget/PocketCsvReader@2.10.0
+- pkg:nuget/PocketCsvReader@2.100.0
+- pkg:nuget/PocketCsvReader@2.101.1
 - pkg:nuget/PocketCsvReader@2.11.0
 - pkg:nuget/PocketCsvReader@2.11.1
 - pkg:nuget/PocketCsvReader@2.12.0
