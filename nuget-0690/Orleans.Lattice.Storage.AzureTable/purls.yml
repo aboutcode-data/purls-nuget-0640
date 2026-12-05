@@ -1,4 +1,5 @@
 - pkg:nuget/Orleans.Lattice.Storage.AzureTable@10.0.0
+- pkg:nuget/Orleans.Lattice.Storage.AzureTable@10.5.0
 - pkg:nuget/Orleans.Lattice.Storage.AzureTable@3.4.0
 - pkg:nuget/Orleans.Lattice.Storage.AzureTable@4.0.0
 - pkg:nuget/Orleans.Lattice.Storage.AzureTable@6.0.1
