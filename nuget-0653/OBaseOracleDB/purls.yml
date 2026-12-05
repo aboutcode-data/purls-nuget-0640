@@ -4,6 +4,11 @@
 - pkg:nuget/OBaseOracleDB@26.10.31
 - pkg:nuget/OBaseOracleDB@26.10.35
 - pkg:nuget/OBaseOracleDB@26.11.1
+- pkg:nuget/OBaseOracleDB@26.11.16
+- pkg:nuget/OBaseOracleDB@26.11.19
+- pkg:nuget/OBaseOracleDB@26.11.20
+- pkg:nuget/OBaseOracleDB@26.11.30
+- pkg:nuget/OBaseOracleDB@26.12.1
 - pkg:nuget/OBaseOracleDB@26.6.26
 - pkg:nuget/OBaseOracleDB@26.6.28
 - pkg:nuget/OBaseOracleDB@26.6.34
