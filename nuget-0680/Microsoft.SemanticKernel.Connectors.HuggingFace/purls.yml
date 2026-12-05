@@ -86,4 +86,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.HuggingFace@1.7.1-preview
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.HuggingFace@1.79.0-preview
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.HuggingFace@1.8.0-preview
+- pkg:nuget/Microsoft.SemanticKernel.Connectors.HuggingFace@1.83.0-preview
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.HuggingFace@1.9.0-preview
