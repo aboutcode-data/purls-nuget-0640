@@ -18,3 +18,6 @@
 - pkg:nuget/dotllm-chunkcache@0.3.0-dev.5366
 - pkg:nuget/dotllm-chunkcache@0.3.0-dev.5388
 - pkg:nuget/dotllm-chunkcache@0.3.0-dev.5490
+- pkg:nuget/dotllm-chunkcache@0.3.0-dev.5652
+- pkg:nuget/dotllm-chunkcache@0.3.0-dev.5683
+- pkg:nuget/dotllm-chunkcache@0.3.0-dev.5694
