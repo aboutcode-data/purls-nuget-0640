@@ -5,3 +5,5 @@
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MicrosoftSql@0.3.4-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MicrosoftSql@0.3.7-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MicrosoftSql@0.3.9-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.MicrosoftSql@0.5.0-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.MicrosoftSql@0.6.1-alpha
