@@ -1,3 +1,6 @@
+- pkg:nuget/DotNetAgentSurface.CommandLine@0.1.113-preview
+- pkg:nuget/DotNetAgentSurface.CommandLine@0.1.114-preview
+- pkg:nuget/DotNetAgentSurface.CommandLine@0.1.116-preview
 - pkg:nuget/DotNetAgentSurface.CommandLine@0.1.89-preview
 - pkg:nuget/DotNetAgentSurface.CommandLine@0.1.90-preview
 - pkg:nuget/DotNetAgentSurface.CommandLine@0.1.91-preview
