@@ -206,6 +206,7 @@
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@17.8.0
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@17.9.0-rc2
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@18.3.0
+- pkg:nuget/Umbraco.Cms.Examine.Lucene@18.3.3
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@18.4.0-rc2
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@9.0.0
 - pkg:nuget/Umbraco.Cms.Examine.Lucene@9.0.0-rc001
