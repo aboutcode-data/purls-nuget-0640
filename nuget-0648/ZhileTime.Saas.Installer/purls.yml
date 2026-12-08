@@ -35,6 +35,7 @@
 - pkg:nuget/ZhileTime.Saas.Installer@11.1.0
 - pkg:nuget/ZhileTime.Saas.Installer@11.4.0
 - pkg:nuget/ZhileTime.Saas.Installer@12.0.0
+- pkg:nuget/ZhileTime.Saas.Installer@14.0.0
 - pkg:nuget/ZhileTime.Saas.Installer@2.1.0
 - pkg:nuget/ZhileTime.Saas.Installer@2.2.0
 - pkg:nuget/ZhileTime.Saas.Installer@2.2.1
