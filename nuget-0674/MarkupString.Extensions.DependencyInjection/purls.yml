@@ -2,3 +2,4 @@
 - pkg:nuget/MarkupString.Extensions.DependencyInjection@2.27.2
 - pkg:nuget/MarkupString.Extensions.DependencyInjection@2.28.0
 - pkg:nuget/MarkupString.Extensions.DependencyInjection@2.29.1
+- pkg:nuget/MarkupString.Extensions.DependencyInjection@2.33.0
