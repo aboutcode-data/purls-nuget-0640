@@ -150,3 +150,4 @@
 - pkg:nuget/EasyBox@5.4.4
 - pkg:nuget/EasyBox@6.3.2
 - pkg:nuget/EasyBox@6.6.3
+- pkg:nuget/EasyBox@6.6.6
