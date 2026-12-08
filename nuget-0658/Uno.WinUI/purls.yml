@@ -4726,3 +4726,7 @@
 - pkg:nuget/Uno.WinUI@7.1.0-dev.774
 - pkg:nuget/Uno.WinUI@7.2.0-dev.17
 - pkg:nuget/Uno.WinUI@7.2.0-dev.21
+- pkg:nuget/Uno.WinUI@7.2.0-dev.36
+- pkg:nuget/Uno.WinUI@7.2.0-dev.37
+- pkg:nuget/Uno.WinUI@7.2.0-dev.39
+- pkg:nuget/Uno.WinUI@7.2.0-dev.43
