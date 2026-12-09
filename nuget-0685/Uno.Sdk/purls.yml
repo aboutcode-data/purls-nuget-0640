@@ -1190,4 +1190,5 @@
 - pkg:nuget/Uno.Sdk@7.1.0-dev.42
 - pkg:nuget/Uno.Sdk@7.1.0-dev.54
 - pkg:nuget/Uno.Sdk@7.1.0-dev.7
+- pkg:nuget/Uno.Sdk@7.1.0-dev.70
 - pkg:nuget/Uno.Sdk@7.1.0-dev.9
