@@ -50,3 +50,5 @@
 - pkg:nuget/Zeepkist.GameLibs@17.15.1867
 - pkg:nuget/Zeepkist.GameLibs@17.5.1800
 - pkg:nuget/Zeepkist.GameLibs@18.0.1933-beta
+- pkg:nuget/Zeepkist.GameLibs@18.18.2108
+- pkg:nuget/Zeepkist.GameLibs@19.999008.2115-beta
