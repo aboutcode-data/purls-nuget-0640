@@ -5,3 +5,4 @@
 - pkg:nuget/CargoWiseReplicationAPIInterface@26.2.25.4
 - pkg:nuget/CargoWiseReplicationAPIInterface@26.2.25.7
 - pkg:nuget/CargoWiseReplicationAPIInterface@26.8.6.1
+- pkg:nuget/CargoWiseReplicationAPIInterface@26.8.6.2
