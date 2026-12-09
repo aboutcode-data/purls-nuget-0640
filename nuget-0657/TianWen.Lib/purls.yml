@@ -106,6 +106,7 @@
 - pkg:nuget/TianWen.Lib@10.1.55991%2B24e3e62ed40ce90cf008a1614cc83bd5cae8cb1a
 - pkg:nuget/TianWen.Lib@10.1.56481%2B66ad8b2a7dc2db3e3dee2f1aa6d01d31c584be7c
 - pkg:nuget/TianWen.Lib@10.1.56521%2B5d32e7ce3313319fcd867add4ead2d8aabfb2d1c
+- pkg:nuget/TianWen.Lib@10.1.56881%2B06c7ca7df903e67c129b081ee6927156a0d4c88d
 - pkg:nuget/TianWen.Lib@3.6.4921%2B88cc92f2ca6e118019abb89f8ae467f52570dc0a
 - pkg:nuget/TianWen.Lib@4.0.4991%2B71ad8615ff93acb87042c661fcf11db3409add76
 - pkg:nuget/TianWen.Lib@4.0.5031%2B62238c6b575cf6c64a7e79a517c7fc10c562a21b
