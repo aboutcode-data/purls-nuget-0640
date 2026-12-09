@@ -35,6 +35,7 @@
 - pkg:nuget/ZhileTime.Hope.BlobStoring@11.4.0
 - pkg:nuget/ZhileTime.Hope.BlobStoring@12.0.0
 - pkg:nuget/ZhileTime.Hope.BlobStoring@12.1.0
+- pkg:nuget/ZhileTime.Hope.BlobStoring@14.0.0
 - pkg:nuget/ZhileTime.Hope.BlobStoring@2.1.0
 - pkg:nuget/ZhileTime.Hope.BlobStoring@2.2.0
 - pkg:nuget/ZhileTime.Hope.BlobStoring@2.2.1
