@@ -4,3 +4,5 @@
 - pkg:nuget/JorgeCostaMacia.DDD.DomainEvent@11.2.4
 - pkg:nuget/JorgeCostaMacia.DDD.DomainEvent@12.0.1-dev.18
 - pkg:nuget/JorgeCostaMacia.DDD.DomainEvent@13.0.0
+- pkg:nuget/JorgeCostaMacia.DDD.DomainEvent@13.0.1
+- pkg:nuget/JorgeCostaMacia.DDD.DomainEvent@13.0.1-dev.21
