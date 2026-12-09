@@ -100,3 +100,5 @@
 - pkg:nuget/Uno.WinUI.MediaPlayer.X11@7.2.0-dev.39
 - pkg:nuget/Uno.WinUI.MediaPlayer.X11@7.2.0-dev.41
 - pkg:nuget/Uno.WinUI.MediaPlayer.X11@7.2.0-dev.43
+- pkg:nuget/Uno.WinUI.MediaPlayer.X11@7.2.0-dev.74
+- pkg:nuget/Uno.WinUI.MediaPlayer.X11@7.2.0-dev.90
