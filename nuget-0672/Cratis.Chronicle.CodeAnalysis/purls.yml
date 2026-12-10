@@ -99,7 +99,11 @@
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.212.9
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.216.0
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.223.4
+- pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.224.1
+- pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.225.0
+- pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.229.0
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.23.1
+- pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.230.0
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.24.1
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.29.3
 - pkg:nuget/Cratis.Chronicle.CodeAnalysis@19.31.10

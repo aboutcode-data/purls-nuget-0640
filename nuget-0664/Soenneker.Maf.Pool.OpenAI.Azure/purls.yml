@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@11.0.225
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@11.0.236
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@11.0.238
+- pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@11.0.251
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@4.0.12
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@4.0.120
 - pkg:nuget/Soenneker.Maf.Pool.OpenAI.Azure@4.0.130
