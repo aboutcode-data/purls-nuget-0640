@@ -95,5 +95,6 @@
 - pkg:nuget/GeniusScanSDK.ScanFlow.Android@5.9.1
 - pkg:nuget/GeniusScanSDK.ScanFlow.Android@6.0.0-beta07
 - pkg:nuget/GeniusScanSDK.ScanFlow.Android@6.0.0-beta13
+- pkg:nuget/GeniusScanSDK.ScanFlow.Android@6.10.0
 - pkg:nuget/GeniusScanSDK.ScanFlow.Android@6.7.0
 - pkg:nuget/GeniusScanSDK.ScanFlow.Android@6.9.0
