@@ -35,6 +35,9 @@
 - pkg:nuget/Soenneker.Librarian.Abstractions@11.0.313
 - pkg:nuget/Soenneker.Librarian.Abstractions@11.0.315
 - pkg:nuget/Soenneker.Librarian.Abstractions@11.0.331
+- pkg:nuget/Soenneker.Librarian.Abstractions@11.0.336
+- pkg:nuget/Soenneker.Librarian.Abstractions@11.0.340
+- pkg:nuget/Soenneker.Librarian.Abstractions@11.0.345
 - pkg:nuget/Soenneker.Librarian.Abstractions@4.0.100
 - pkg:nuget/Soenneker.Librarian.Abstractions@4.0.108
 - pkg:nuget/Soenneker.Librarian.Abstractions@4.0.2
