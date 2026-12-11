@@ -14,6 +14,9 @@
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.597
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.606
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.611
+- pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.614
+- pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.616
+- pkg:nuget/Soenneker.Blazor.ScreenInfo@11.0.620
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@3.0.1
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@3.0.10
 - pkg:nuget/Soenneker.Blazor.ScreenInfo@3.0.100
