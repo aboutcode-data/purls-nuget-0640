@@ -1,4 +1,5 @@
 - pkg:nuget/Elsa.Agents.Persistence@3.10.2
+- pkg:nuget/Elsa.Agents.Persistence@3.11.1
 - pkg:nuget/Elsa.Agents.Persistence@3.3.0
 - pkg:nuget/Elsa.Agents.Persistence@3.3.0-rc1
 - pkg:nuget/Elsa.Agents.Persistence@3.3.0-rc2
