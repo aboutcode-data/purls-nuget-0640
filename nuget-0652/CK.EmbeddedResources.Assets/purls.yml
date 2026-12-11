@@ -4,3 +4,4 @@
 - pkg:nuget/CK.EmbeddedResources.Assets@1.0.1
 - pkg:nuget/CK.EmbeddedResources.Assets@2.0.0
 - pkg:nuget/CK.EmbeddedResources.Assets@2.0.6
+- pkg:nuget/CK.EmbeddedResources.Assets@3.0.0

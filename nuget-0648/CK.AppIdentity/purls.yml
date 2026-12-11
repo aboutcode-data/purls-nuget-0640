@@ -17,3 +17,4 @@
 - pkg:nuget/CK.AppIdentity@0.8.0
 - pkg:nuget/CK.AppIdentity@0.8.1
 - pkg:nuget/CK.AppIdentity@0.9.0
+- pkg:nuget/CK.AppIdentity@2.0.0
