@@ -253,3 +253,4 @@
 - pkg:nuget/AWSSDK.DirectoryServiceData@4.0.2.32
 - pkg:nuget/AWSSDK.DirectoryServiceData@4.0.3.4
 - pkg:nuget/AWSSDK.DirectoryServiceData@4.1.0.5
+- pkg:nuget/AWSSDK.DirectoryServiceData@4.1.0.6
