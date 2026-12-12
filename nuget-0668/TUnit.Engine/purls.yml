@@ -878,3 +878,4 @@
 - pkg:nuget/TUnit.Engine@1.9.81
 - pkg:nuget/TUnit.Engine@1.9.85
 - pkg:nuget/TUnit.Engine@1.90.3
+- pkg:nuget/TUnit.Engine@1.91.1
