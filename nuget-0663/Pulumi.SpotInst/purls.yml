@@ -352,6 +352,7 @@
 - pkg:nuget/Pulumi.SpotInst@3.14.0-alpha.1643837154%2B6e54b814
 - pkg:nuget/Pulumi.SpotInst@3.14.0-alpha.1646153528%2B8c33f838
 - pkg:nuget/Pulumi.SpotInst@3.14.0-alpha.1646178527%2B0209b110
+- pkg:nuget/Pulumi.SpotInst@3.142.0-alpha.1797003342
 - pkg:nuget/Pulumi.SpotInst@3.15.0
 - pkg:nuget/Pulumi.SpotInst@3.15.0-alpha.1647611234%2Be32523ac
 - pkg:nuget/Pulumi.SpotInst@3.15.0-alpha.1647887266%2B4ddbe26c
