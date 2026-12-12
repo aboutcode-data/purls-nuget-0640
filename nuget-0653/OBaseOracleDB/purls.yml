@@ -21,3 +21,4 @@
 - pkg:nuget/OBaseOracleDB@26.9.29
 - pkg:nuget/OBaseOracleDB@27.0.1
 - pkg:nuget/OBaseOracleDB@27.0.3
+- pkg:nuget/OBaseOracleDB@27.0.5
