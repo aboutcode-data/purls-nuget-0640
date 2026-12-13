@@ -44,6 +44,7 @@
 - pkg:nuget/IctBaden.Framework@1.5.3
 - pkg:nuget/IctBaden.Framework@1.5.4
 - pkg:nuget/IctBaden.Framework@1.5.5
+- pkg:nuget/IctBaden.Framework@10.1.0
 - pkg:nuget/IctBaden.Framework@2.0.0
 - pkg:nuget/IctBaden.Framework@2.0.1
 - pkg:nuget/IctBaden.Framework@2.0.2
