@@ -14,3 +14,10 @@
 - pkg:nuget/Leistd.Webhooks.AspNetCore@2.0.0-beta.524
 - pkg:nuget/Leistd.Webhooks.AspNetCore@2.0.0-beta.582
 - pkg:nuget/Leistd.Webhooks.AspNetCore@2.0.1-beta.9
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.103
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.152
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.154
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.158
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.61
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.92
+- pkg:nuget/Leistd.Webhooks.AspNetCore@2.1.0-beta.94
