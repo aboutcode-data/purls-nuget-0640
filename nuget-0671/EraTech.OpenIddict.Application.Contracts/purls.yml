@@ -62,3 +62,5 @@
 - pkg:nuget/EraTech.OpenIddict.Application.Contracts@2.2.30
 - pkg:nuget/EraTech.OpenIddict.Application.Contracts@2.2.39
 - pkg:nuget/EraTech.OpenIddict.Application.Contracts@2.2.45
+- pkg:nuget/EraTech.OpenIddict.Application.Contracts@2.4.1
+- pkg:nuget/EraTech.OpenIddict.Application.Contracts@2.4.2
