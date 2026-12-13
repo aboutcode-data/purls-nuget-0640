@@ -37,3 +37,5 @@
 - pkg:nuget/Soenneker.Librarian.CouchDb@11.0.336
 - pkg:nuget/Soenneker.Librarian.CouchDb@11.0.340
 - pkg:nuget/Soenneker.Librarian.CouchDb@11.0.345
+- pkg:nuget/Soenneker.Librarian.CouchDb@11.0.370
+- pkg:nuget/Soenneker.Librarian.CouchDb@11.0.371
