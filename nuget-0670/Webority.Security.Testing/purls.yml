@@ -54,4 +54,6 @@
 - pkg:nuget/Webority.Security.Testing@0.81.0
 - pkg:nuget/Webority.Security.Testing@0.86.0
 - pkg:nuget/Webority.Security.Testing@0.86.1
+- pkg:nuget/Webority.Security.Testing@0.88.0
 - pkg:nuget/Webority.Security.Testing@0.9.0
+- pkg:nuget/Webority.Security.Testing@0.92.0
