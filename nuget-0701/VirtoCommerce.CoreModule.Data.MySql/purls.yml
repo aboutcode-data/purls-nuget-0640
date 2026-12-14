@@ -2,6 +2,7 @@
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1002.0
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1011.0
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1012.0
+- pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1012.2
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1014.0
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.1015.0
 - pkg:nuget/VirtoCommerce.CoreModule.Data.MySql@3.206.0
