@@ -282,6 +282,8 @@
 - pkg:nuget/Soenneker.Cosmos.Serializer@11.0.2827
 - pkg:nuget/Soenneker.Cosmos.Serializer@11.0.2829
 - pkg:nuget/Soenneker.Cosmos.Serializer@11.0.2844
+- pkg:nuget/Soenneker.Cosmos.Serializer@11.0.2847
+- pkg:nuget/Soenneker.Cosmos.Serializer@11.0.2851
 - pkg:nuget/Soenneker.Cosmos.Serializer@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Serializer@2.0.2
 - pkg:nuget/Soenneker.Cosmos.Serializer@2.0.269
