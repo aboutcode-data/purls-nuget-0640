@@ -25,3 +25,4 @@
 - pkg:nuget/MMCA.Common.AI.OpenAI@1.317.0
 - pkg:nuget/MMCA.Common.AI.OpenAI@1.322.0
 - pkg:nuget/MMCA.Common.AI.OpenAI@1.343.0
+- pkg:nuget/MMCA.Common.AI.OpenAI@1.345.0
