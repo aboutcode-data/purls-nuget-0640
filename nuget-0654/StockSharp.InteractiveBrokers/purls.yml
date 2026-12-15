@@ -42,6 +42,7 @@
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.19
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.2
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.20
+- pkg:nuget/StockSharp.InteractiveBrokers@5.0.204
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.21
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.22
 - pkg:nuget/StockSharp.InteractiveBrokers@5.0.23
