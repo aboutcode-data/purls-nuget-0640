@@ -1,3 +1,5 @@
+- pkg:nuget/LuceneNet303r2@3.0.3.12
+- pkg:nuget/LuceneNet303r2@3.0.3.12-r1
 - pkg:nuget/LuceneNet303r2@3.0.3.2
 - pkg:nuget/LuceneNet303r2@3.0.3.3
 - pkg:nuget/LuceneNet303r2@3.0.3.4
