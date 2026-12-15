@@ -60,3 +60,5 @@
 - pkg:nuget/Clmi.Api.Sdk.v2@1.0.0-preview.54125
 - pkg:nuget/Clmi.Api.Sdk.v2@1.0.0-preview.54145
 - pkg:nuget/Clmi.Api.Sdk.v2@1.0.0-preview.54165
+- pkg:nuget/Clmi.Api.Sdk.v2@1.0.0-preview.54177
+- pkg:nuget/Clmi.Api.Sdk.v2@1.0.0-preview.54179
