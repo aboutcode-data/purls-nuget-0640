@@ -310,3 +310,5 @@
 - pkg:nuget/Xamarin.FaceCore.Basic.Droid@8.5.862-nightly
 - pkg:nuget/Xamarin.FaceCore.Basic.Droid@8.5.883-rc
 - pkg:nuget/Xamarin.FaceCore.Basic.Droid@8.5.887
+- pkg:nuget/Xamarin.FaceCore.Basic.Droid@8.6.899-rc
+- pkg:nuget/Xamarin.FaceCore.Basic.Droid@8.6.901-nightly
