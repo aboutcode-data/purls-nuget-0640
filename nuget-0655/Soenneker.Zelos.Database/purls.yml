@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.Zelos.Database@11.0.880
 - pkg:nuget/Soenneker.Zelos.Database@11.0.884
 - pkg:nuget/Soenneker.Zelos.Database@11.0.888
+- pkg:nuget/Soenneker.Zelos.Database@11.0.899
 - pkg:nuget/Soenneker.Zelos.Database@3.0.1
 - pkg:nuget/Soenneker.Zelos.Database@3.0.10
 - pkg:nuget/Soenneker.Zelos.Database@3.0.100
