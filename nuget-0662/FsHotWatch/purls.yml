@@ -5,6 +5,7 @@
 - pkg:nuget/FsHotWatch@0.10.0-alpha.111
 - pkg:nuget/FsHotWatch@0.10.0-alpha.125
 - pkg:nuget/FsHotWatch@0.10.0-alpha.13
+- pkg:nuget/FsHotWatch@0.10.0-alpha.133
 - pkg:nuget/FsHotWatch@0.10.0-alpha.16
 - pkg:nuget/FsHotWatch@0.10.0-alpha.20
 - pkg:nuget/FsHotWatch@0.10.0-alpha.26
