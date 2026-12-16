@@ -33,3 +33,5 @@
 - pkg:nuget/NTComponents@2.4.0
 - pkg:nuget/NTComponents@2.4.0-preview.1
 - pkg:nuget/NTComponents@2.5.0-preview.1
+- pkg:nuget/NTComponents@2.6.0
+- pkg:nuget/NTComponents@2.6.0-preview.1
