@@ -33,6 +33,7 @@
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.0-beta5
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.0-beta6
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.1
+- pkg:nuget/Lextm.SharpSnmpLib@12.5.11
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.2%2B6
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.3%2B23
 - pkg:nuget/Lextm.SharpSnmpLib@12.5.3-alpha.2
