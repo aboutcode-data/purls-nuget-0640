@@ -83,6 +83,7 @@
 - pkg:nuget/Mrgrain.CdkEsbuild@5.0.8
 - pkg:nuget/Mrgrain.CdkEsbuild@5.0.9
 - pkg:nuget/Mrgrain.CdkEsbuild@5.1.0
+- pkg:nuget/Mrgrain.CdkEsbuild@5.10.0
 - pkg:nuget/Mrgrain.CdkEsbuild@5.2.0
 - pkg:nuget/Mrgrain.CdkEsbuild@5.2.1
 - pkg:nuget/Mrgrain.CdkEsbuild@5.2.10
