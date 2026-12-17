@@ -11,6 +11,7 @@
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@1.1.0
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@1.2.0
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@1.2.1
+- pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@10.0.2
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@6.0.0
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@6.0.1
 - pkg:nuget/Analogy.LogViewer.ElasticCommonSchema@6.0.2
