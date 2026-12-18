@@ -108,3 +108,5 @@
 - pkg:nuget/GreatUtilities.SharedLibrary@0.1.565-beta
 - pkg:nuget/GreatUtilities.SharedLibrary@0.1.570-beta
 - pkg:nuget/GreatUtilities.SharedLibrary@0.1.575-alpha
+- pkg:nuget/GreatUtilities.SharedLibrary@0.1.582-beta
+- pkg:nuget/GreatUtilities.SharedLibrary@0.1.583-beta
