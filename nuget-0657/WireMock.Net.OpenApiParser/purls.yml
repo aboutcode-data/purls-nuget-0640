@@ -188,3 +188,4 @@
 - pkg:nuget/WireMock.Net.OpenApiParser@2.2.0
 - pkg:nuget/WireMock.Net.OpenApiParser@2.20.0
 - pkg:nuget/WireMock.Net.OpenApiParser@2.21.0
+- pkg:nuget/WireMock.Net.OpenApiParser@2.37.0
