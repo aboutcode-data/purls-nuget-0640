@@ -595,3 +595,4 @@
 - pkg:nuget/AWSSDK.DocDBElastic@4.1.0.5
 - pkg:nuget/AWSSDK.DocDBElastic@4.1.0.6
 - pkg:nuget/AWSSDK.DocDBElastic@4.1.100
+- pkg:nuget/AWSSDK.DocDBElastic@4.1.100.1
