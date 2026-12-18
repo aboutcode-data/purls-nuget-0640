@@ -65,6 +65,7 @@
 - pkg:nuget/CDCD.Charging.Hangfire@1.3.0
 - pkg:nuget/CDCD.Charging.Hangfire@1.3.1
 - pkg:nuget/CDCD.Charging.Hangfire@1.3.14
+- pkg:nuget/CDCD.Charging.Hangfire@1.3.15
 - pkg:nuget/CDCD.Charging.Hangfire@1.3.4
 - pkg:nuget/CDCD.Charging.Hangfire@1.3.7
 - pkg:nuget/CDCD.Charging.Hangfire@2.0.0
