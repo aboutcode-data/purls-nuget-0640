@@ -1,3 +1,5 @@
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.108
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.122
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.23
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.28
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.34
@@ -5,6 +7,10 @@
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.48
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.55
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.65
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.80
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.84
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.89
+- pkg:nuget/Soenneker.Railway.GraphQlClientUtil@11.0.90
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@4.0.2
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@4.0.7
 - pkg:nuget/Soenneker.Railway.GraphQlClientUtil@4.0.9
