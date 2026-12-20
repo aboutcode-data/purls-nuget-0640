@@ -69,3 +69,7 @@
 - pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.7.10-beta
 - pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.7.2-beta
 - pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.7.41-beta
+- pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.8.12-beta
+- pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.8.23-beta
+- pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.8.27-beta
+- pkg:nuget/TabBlazor.QuickTable.EntityFramework@1.8.6-beta
