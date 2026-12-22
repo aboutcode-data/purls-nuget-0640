@@ -71,3 +71,4 @@
 - pkg:nuget/Octopus.OctoNotes.GitHubUpdater.Tool@0.0.3048-pull-563
 - pkg:nuget/Octopus.OctoNotes.GitHubUpdater.Tool@0.0.3054-pull-565
 - pkg:nuget/Octopus.OctoNotes.GitHubUpdater.Tool@0.0.3056
+- pkg:nuget/Octopus.OctoNotes.GitHubUpdater.Tool@0.0.3077
