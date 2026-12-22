@@ -7,6 +7,7 @@
 - pkg:nuget/RedmentCore.Communication.Email@1.0.6
 - pkg:nuget/RedmentCore.Communication.Email@1.0.7
 - pkg:nuget/RedmentCore.Communication.Email@1.0.8
+- pkg:nuget/RedmentCore.Communication.Email@10.0.0
 - pkg:nuget/RedmentCore.Communication.Email@6.1.0.10
 - pkg:nuget/RedmentCore.Communication.Email@6.1.0.11
 - pkg:nuget/RedmentCore.Communication.Email@6.1.0.12
