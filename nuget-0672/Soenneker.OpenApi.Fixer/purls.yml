@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.OpenApi.Fixer@11.0.489
 - pkg:nuget/Soenneker.OpenApi.Fixer@11.0.495
 - pkg:nuget/Soenneker.OpenApi.Fixer@11.0.498
+- pkg:nuget/Soenneker.OpenApi.Fixer@11.0.508
+- pkg:nuget/Soenneker.OpenApi.Fixer@11.0.509
 - pkg:nuget/Soenneker.OpenApi.Fixer@3.0.1
 - pkg:nuget/Soenneker.OpenApi.Fixer@3.0.10
 - pkg:nuget/Soenneker.OpenApi.Fixer@3.0.13
