@@ -12,6 +12,7 @@
 - pkg:nuget/Soenneker.Radarr.HttpClients@11.0.219
 - pkg:nuget/Soenneker.Radarr.HttpClients@11.0.223
 - pkg:nuget/Soenneker.Radarr.HttpClients@11.0.227
+- pkg:nuget/Soenneker.Radarr.HttpClients@11.0.231
 - pkg:nuget/Soenneker.Radarr.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Radarr.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Radarr.HttpClients@4.0.111
