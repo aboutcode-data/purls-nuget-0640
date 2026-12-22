@@ -147,6 +147,7 @@
 - pkg:nuget/DTOMaker.Runtime@2.3.1
 - pkg:nuget/DTOMaker.Runtime@2.3.10
 - pkg:nuget/DTOMaker.Runtime@2.3.7
+- pkg:nuget/DTOMaker.Runtime@3.0.129-dev
 - pkg:nuget/DTOMaker.Runtime@3.0.42-dev
 - pkg:nuget/DTOMaker.Runtime@3.0.46-dev
 - pkg:nuget/DTOMaker.Runtime@3.0.53-dev
