@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.SendGrid.Client@11.0.2875
 - pkg:nuget/Soenneker.SendGrid.Client@11.0.2877
 - pkg:nuget/Soenneker.SendGrid.Client@11.0.2878
+- pkg:nuget/Soenneker.SendGrid.Client@11.0.2882
+- pkg:nuget/Soenneker.SendGrid.Client@11.0.2883
 - pkg:nuget/Soenneker.SendGrid.Client@2.1.1
 - pkg:nuget/Soenneker.SendGrid.Client@2.1.10
 - pkg:nuget/Soenneker.SendGrid.Client@2.1.100
