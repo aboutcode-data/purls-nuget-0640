@@ -49,6 +49,7 @@
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@29.3.0
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@29.4.0
 - pkg:nuget/OCI.DotNetSDK.Appmgmtcontrol@30.0.0

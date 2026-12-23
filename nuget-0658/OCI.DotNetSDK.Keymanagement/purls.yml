@@ -61,6 +61,7 @@
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Keymanagement@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Keymanagement@17.1.0

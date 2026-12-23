@@ -50,6 +50,7 @@
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@29.1.0
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@29.2.0
 - pkg:nuget/OCI.DotNetSDK.Servicemanagerproxy@29.3.0

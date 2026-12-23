@@ -48,6 +48,7 @@
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@140.0.0
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@144.1.0
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@151.0.0
+- pkg:nuget/OCI.DotNetSDK.Emwarehouse@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@39.2.0
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@39.3.0
 - pkg:nuget/OCI.DotNetSDK.Emwarehouse@40.0.0
