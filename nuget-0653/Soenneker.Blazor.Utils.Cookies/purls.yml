@@ -24,6 +24,7 @@
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.271
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.272
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.279
+- pkg:nuget/Soenneker.Blazor.Utils.Cookies@11.0.283
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.104
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.121
 - pkg:nuget/Soenneker.Blazor.Utils.Cookies@4.0.129
