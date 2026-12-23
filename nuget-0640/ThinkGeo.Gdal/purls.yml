@@ -1223,3 +1223,4 @@
 - pkg:nuget/ThinkGeo.Gdal@15.1.0-beta042
 - pkg:nuget/ThinkGeo.Gdal@15.1.0-beta043
 - pkg:nuget/ThinkGeo.Gdal@15.2.0-beta015
+- pkg:nuget/ThinkGeo.Gdal@15.2.0-beta020
