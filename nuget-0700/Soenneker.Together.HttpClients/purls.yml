@@ -13,6 +13,8 @@
 - pkg:nuget/Soenneker.Together.HttpClients@11.0.205
 - pkg:nuget/Soenneker.Together.HttpClients@11.0.212
 - pkg:nuget/Soenneker.Together.HttpClients@11.0.218
+- pkg:nuget/Soenneker.Together.HttpClients@11.0.226
+- pkg:nuget/Soenneker.Together.HttpClients@11.0.231
 - pkg:nuget/Soenneker.Together.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Together.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Together.HttpClients@4.0.109
