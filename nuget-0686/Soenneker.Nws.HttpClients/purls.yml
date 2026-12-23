@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Nws.HttpClients@11.0.206
 - pkg:nuget/Soenneker.Nws.HttpClients@11.0.220
 - pkg:nuget/Soenneker.Nws.HttpClients@11.0.224
+- pkg:nuget/Soenneker.Nws.HttpClients@11.0.235
+- pkg:nuget/Soenneker.Nws.HttpClients@11.0.238
 - pkg:nuget/Soenneker.Nws.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Nws.HttpClients@4.0.112
 - pkg:nuget/Soenneker.Nws.HttpClients@4.0.124
