@@ -17,6 +17,9 @@
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.412
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.413
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.414
+- pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.423
+- pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.425
+- pkg:nuget/Soenneker.Resend.OpenApi.Suite@11.0.427
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@3.0.1
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@3.0.10
 - pkg:nuget/Soenneker.Resend.OpenApi.Suite@3.0.11
