@@ -23,6 +23,7 @@
 - pkg:nuget/BoldReports.CRI.Signature@14.1.19
 - pkg:nuget/BoldReports.CRI.Signature@14.1.23
 - pkg:nuget/BoldReports.CRI.Signature@15.1.16
+- pkg:nuget/BoldReports.CRI.Signature@16.1.14
 - pkg:nuget/BoldReports.CRI.Signature@6.3.24
 - pkg:nuget/BoldReports.CRI.Signature@6.3.25
 - pkg:nuget/BoldReports.CRI.Signature@6.3.26
