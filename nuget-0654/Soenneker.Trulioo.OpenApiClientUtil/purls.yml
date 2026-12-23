@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@11.0.216
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@11.0.222
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@11.0.229
+- pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@11.0.245
+- pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@11.0.251
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@4.0.113
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@4.0.116
 - pkg:nuget/Soenneker.Trulioo.OpenApiClientUtil@4.0.128
