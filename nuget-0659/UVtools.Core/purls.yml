@@ -153,3 +153,4 @@
 - pkg:nuget/UVtools.Core@5.2.0
 - pkg:nuget/UVtools.Core@5.2.1
 - pkg:nuget/UVtools.Core@6.0.1
+- pkg:nuget/UVtools.Core@7.2.4
