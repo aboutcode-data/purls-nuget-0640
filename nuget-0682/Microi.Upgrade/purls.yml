@@ -84,3 +84,4 @@
 - pkg:nuget/Microi.Upgrade@9.5.4
 - pkg:nuget/Microi.Upgrade@9.6.0
 - pkg:nuget/Microi.Upgrade@9.7.1
+- pkg:nuget/Microi.Upgrade@9.7.3
