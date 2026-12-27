@@ -4,6 +4,7 @@
 - pkg:nuget/ZStack.Extensions@1.0.1.10
 - pkg:nuget/ZStack.Extensions@1.0.1.11
 - pkg:nuget/ZStack.Extensions@10.0.3
+- pkg:nuget/ZStack.Extensions@11.0.0-preview.1
 - pkg:nuget/ZStack.Extensions@2.0.0-dev
 - pkg:nuget/ZStack.Extensions@2.0.1-dev
 - pkg:nuget/ZStack.Extensions@2.0.10-dev
