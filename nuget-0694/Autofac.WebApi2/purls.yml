@@ -19,3 +19,4 @@
 - pkg:nuget/Autofac.WebApi2@6.0.1
 - pkg:nuget/Autofac.WebApi2@6.1.0
 - pkg:nuget/Autofac.WebApi2@6.1.1
+- pkg:nuget/Autofac.WebApi2@8.0.0
