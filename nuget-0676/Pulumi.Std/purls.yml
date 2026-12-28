@@ -47,3 +47,5 @@
 - pkg:nuget/Pulumi.Std@2.4.0-alpha.1797724171
 - pkg:nuget/Pulumi.Std@2.4.0-alpha.1798010008
 - pkg:nuget/Pulumi.Std@2.4.0-alpha.1798010559
+- pkg:nuget/Pulumi.Std@2.4.0-alpha.1798441689
+- pkg:nuget/Pulumi.Std@2.4.0-alpha.1798442284
