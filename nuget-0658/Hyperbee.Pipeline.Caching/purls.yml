@@ -14,3 +14,4 @@
 - pkg:nuget/Hyperbee.Pipeline.Caching@2.1.0
 - pkg:nuget/Hyperbee.Pipeline.Caching@2.11.1
 - pkg:nuget/Hyperbee.Pipeline.Caching@2.16.0
+- pkg:nuget/Hyperbee.Pipeline.Caching@3.3.0
