@@ -29,3 +29,4 @@
 - pkg:nuget/Lobasoft.Core.CommandHandlers@1.0.7
 - pkg:nuget/Lobasoft.Core.CommandHandlers@1.0.8
 - pkg:nuget/Lobasoft.Core.CommandHandlers@1.0.9
+- pkg:nuget/Lobasoft.Core.CommandHandlers@2.0.2
