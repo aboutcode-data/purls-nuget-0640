@@ -19,6 +19,12 @@
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.187
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.191
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.201
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.205
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.206
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.208
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.210
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.211
+- pkg:nuget/Soenneker.Context7.OpenApiClientUtil@11.0.213
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@4.0.105
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@4.0.18
 - pkg:nuget/Soenneker.Context7.OpenApiClientUtil@4.0.27
