@@ -35,6 +35,9 @@
 - pkg:nuget/Soenneker.Blazor.Videojs@11.0.534
 - pkg:nuget/Soenneker.Blazor.Videojs@11.0.537
 - pkg:nuget/Soenneker.Blazor.Videojs@11.0.541
+- pkg:nuget/Soenneker.Blazor.Videojs@11.0.549
+- pkg:nuget/Soenneker.Blazor.Videojs@11.0.554
+- pkg:nuget/Soenneker.Blazor.Videojs@11.0.556
 - pkg:nuget/Soenneker.Blazor.Videojs@4.0.104
 - pkg:nuget/Soenneker.Blazor.Videojs@4.0.134
 - pkg:nuget/Soenneker.Blazor.Videojs@4.0.144
