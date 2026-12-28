@@ -64,3 +64,4 @@
 - pkg:nuget/SecureHttpClient@2.4.7
 - pkg:nuget/SecureHttpClient@2.4.8
 - pkg:nuget/SecureHttpClient@2.4.9
+- pkg:nuget/SecureHttpClient@2.5.1
