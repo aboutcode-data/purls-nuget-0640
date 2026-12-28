@@ -1,1 +1,5 @@
 - pkg:nuget/Svg.Editor.Skia@3.6.0
+- pkg:nuget/Svg.Editor.Skia@4.9.1
+- pkg:nuget/Svg.Editor.Skia@5.1.1
+- pkg:nuget/Svg.Editor.Skia@5.2.1
+- pkg:nuget/Svg.Editor.Skia@5.2.4
