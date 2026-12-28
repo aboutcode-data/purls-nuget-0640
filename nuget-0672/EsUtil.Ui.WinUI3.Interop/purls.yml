@@ -1,4 +1,9 @@
 - pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.1.0
+- pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.11.0
+- pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.12.0
+- pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.13.3
+- pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.16.0
+- pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.16.3
 - pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.5.1
 - pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.6.2
 - pkg:nuget/EsUtil.Ui.WinUI3.Interop@0.6.5
