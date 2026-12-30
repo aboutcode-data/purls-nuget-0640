@@ -58,3 +58,4 @@
 - pkg:nuget/Cnblogs.Architecture.Ddd.Domain.Abstractions@21.3.4
 - pkg:nuget/Cnblogs.Architecture.Ddd.Domain.Abstractions@21.6.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Domain.Abstractions@22.1.0
+- pkg:nuget/Cnblogs.Architecture.Ddd.Domain.Abstractions@22.3.3
