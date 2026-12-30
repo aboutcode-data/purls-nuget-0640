@@ -19,6 +19,11 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.3378
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.356
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.368
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.3964
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.4105
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.4112
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.4165
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.4173
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.558
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.565
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Storage.AzureBlob@0.4522.0-alpha.635
