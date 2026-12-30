@@ -1120,3 +1120,5 @@
 - pkg:nuget/ThinkGeo.Printers@15.1.0-beta043
 - pkg:nuget/ThinkGeo.Printers@15.2.0-beta015
 - pkg:nuget/ThinkGeo.Printers@15.2.0-beta020
+- pkg:nuget/ThinkGeo.Printers@15.2.0-beta027
+- pkg:nuget/ThinkGeo.Printers@15.2.0-beta028
