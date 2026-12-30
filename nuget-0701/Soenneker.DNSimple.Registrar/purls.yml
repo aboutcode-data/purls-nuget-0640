@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.DNSimple.Registrar@11.0.793
 - pkg:nuget/Soenneker.DNSimple.Registrar@11.0.795
 - pkg:nuget/Soenneker.DNSimple.Registrar@11.0.799
+- pkg:nuget/Soenneker.DNSimple.Registrar@11.0.805
+- pkg:nuget/Soenneker.DNSimple.Registrar@11.0.806
 - pkg:nuget/Soenneker.DNSimple.Registrar@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Registrar@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Registrar@3.0.100
