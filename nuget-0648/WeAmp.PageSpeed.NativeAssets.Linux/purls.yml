@@ -20,6 +20,7 @@
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.0.8
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.0.9
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.10.0
+- pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.14.0
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.4.0
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.5.2
 - pkg:nuget/WeAmp.PageSpeed.NativeAssets.Linux@2.6.0
