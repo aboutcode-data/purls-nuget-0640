@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@11.0.273
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@11.0.277
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@11.0.278
+- pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@11.0.279
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@4.0.106
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Netlify.OpenApiClientUtil@4.0.109
