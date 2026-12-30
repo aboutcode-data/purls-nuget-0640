@@ -7,6 +7,9 @@
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.132
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.157
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.163
+- pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.164
+- pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.165
+- pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.166
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.50
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.53
 - pkg:nuget/Soenneker.PlanetScale.OpenApiClientUtil@11.0.62
