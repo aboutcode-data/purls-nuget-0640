@@ -18,4 +18,6 @@
 - pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.32
 - pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.50
 - pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.53
+- pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.55
+- pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.56
 - pkg:nuget/SpCraft.Net.Common.Browser.Client@2.0.8
