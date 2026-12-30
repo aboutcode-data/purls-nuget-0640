@@ -18,9 +18,12 @@
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.2.0
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.2.1
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.20.3
+- pkg:nuget/NE.Standard.UI.Components.Foundation@2.22.6
+- pkg:nuget/NE.Standard.UI.Components.Foundation@2.22.7
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.3.0
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.6.2
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.8.0
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.8.1
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.8.2
 - pkg:nuget/NE.Standard.UI.Components.Foundation@2.9.0
+- pkg:nuget/NE.Standard.UI.Components.Foundation@4.2.0
