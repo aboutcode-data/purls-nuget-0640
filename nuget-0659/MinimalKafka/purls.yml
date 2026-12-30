@@ -33,6 +33,7 @@
 - pkg:nuget/MinimalKafka@0.14.0-preview-9
 - pkg:nuget/MinimalKafka@0.18.0-alpha001
 - pkg:nuget/MinimalKafka@0.18.0-alpha005
+- pkg:nuget/MinimalKafka@0.19.0-alpha003
 - pkg:nuget/MinimalKafka@0.2.0
 - pkg:nuget/MinimalKafka@0.2.1
 - pkg:nuget/MinimalKafka@0.2.2
