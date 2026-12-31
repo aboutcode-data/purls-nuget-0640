@@ -34,6 +34,7 @@
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@11.0.673
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@11.0.675
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@11.0.680
+- pkg:nuget/Soenneker.Cosmos.Repositories.Shared@11.0.681
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@3.0.1
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@3.0.10
 - pkg:nuget/Soenneker.Cosmos.Repositories.Shared@3.0.11
