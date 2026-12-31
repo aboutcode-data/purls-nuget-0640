@@ -901,4 +901,6 @@
 - pkg:nuget/Terminal.Gui@2.6.1-develop.6
 - pkg:nuget/Terminal.Gui@2.6.1-develop.67
 - pkg:nuget/Terminal.Gui@2.6.1-develop.68
+- pkg:nuget/Terminal.Gui@2.6.1-develop.69
+- pkg:nuget/Terminal.Gui@2.6.1-develop.70
 - pkg:nuget/Terminal.Gui@2.6.1-develop.8
