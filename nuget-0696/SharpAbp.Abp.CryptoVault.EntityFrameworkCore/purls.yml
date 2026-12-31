@@ -87,3 +87,4 @@
 - pkg:nuget/SharpAbp.Abp.CryptoVault.EntityFrameworkCore@4.7.5
 - pkg:nuget/SharpAbp.Abp.CryptoVault.EntityFrameworkCore@4.8.0
 - pkg:nuget/SharpAbp.Abp.CryptoVault.EntityFrameworkCore@6.0.1
+- pkg:nuget/SharpAbp.Abp.CryptoVault.EntityFrameworkCore@6.2.0
