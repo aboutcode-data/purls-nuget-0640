@@ -12,3 +12,4 @@
 - pkg:nuget/NPipeline.Extensions.Testing@0.66.0
 - pkg:nuget/NPipeline.Extensions.Testing@0.7.1
 - pkg:nuget/NPipeline.Extensions.Testing@0.70.0
+- pkg:nuget/NPipeline.Extensions.Testing@0.71.0
