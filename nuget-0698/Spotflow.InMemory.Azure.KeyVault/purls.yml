@@ -20,6 +20,7 @@
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.16.1
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.16.2
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.2.0
+- pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.22.0
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.3.0
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.3.1
 - pkg:nuget/Spotflow.InMemory.Azure.KeyVault@0.4.0
