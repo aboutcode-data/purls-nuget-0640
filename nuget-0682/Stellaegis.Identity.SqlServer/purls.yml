@@ -2,3 +2,5 @@
 - pkg:nuget/Stellaegis.Identity.SqlServer@8.0.0
 - pkg:nuget/Stellaegis.Identity.SqlServer@9.0.0
 - pkg:nuget/Stellaegis.Identity.SqlServer@9.0.1
+- pkg:nuget/Stellaegis.Identity.SqlServer@9.3.0
+- pkg:nuget/Stellaegis.Identity.SqlServer@9.5.0
