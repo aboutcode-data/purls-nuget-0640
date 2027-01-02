@@ -23,6 +23,8 @@
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@11.0.534
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@11.0.536
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@11.0.548
+- pkg:nuget/Soenneker.Blazor.Google.TagManager@11.0.553
+- pkg:nuget/Soenneker.Blazor.Google.TagManager@11.0.557
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@3.0.1
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@3.0.10
 - pkg:nuget/Soenneker.Blazor.Google.TagManager@3.0.11
