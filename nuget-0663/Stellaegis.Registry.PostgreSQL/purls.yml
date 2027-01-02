@@ -1,1 +1,2 @@
 - pkg:nuget/Stellaegis.Registry.PostgreSQL@7.0.0
+- pkg:nuget/Stellaegis.Registry.PostgreSQL@8.2.0
